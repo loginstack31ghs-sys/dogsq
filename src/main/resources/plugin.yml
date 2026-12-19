@@ -1,0 +1,15 @@
+name: PeriShow
+version: 1.0.0
+main: me.peri.PeriPlugin
+api-version: '1.21'
+description: Buz kiz ve ates erkek perileri 28x28 alanda doner ve kapisir
+commands:
+  cagir:
+    description: Periler cagirilir (merkez = senin durdugun yer). /cagir dur ile durdurulur.
+    usage: /cagir [dur]
+    aliases: [cagır, periler, peridur]
+    permission: peri.use
+permissions:
+  peri.use:
+    description: Peri gosterisini baslatma/durdurma
+    default: true
